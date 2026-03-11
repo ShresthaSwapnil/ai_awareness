@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Career Awareness: Preparing for the Future of Work</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Using Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for standard icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Dynamic Background Elements -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+
+    <div class="presentation-container">
+        
+        <!-- Slide 1: Title -->
+        <section class="slide active" id="slide-1">
+            <div class="content-wrapper text-center">
+                <div class="hero-icon floating">
+                    <i class="fa-solid fa-brain"></i>
+                    <i class="fa-solid fa-microchip tech-accent-icon"></i>
+                </div>
+                <h1 class="gradient-text title-large">AI & Career Awareness</h1>
+                <h2 class="subtitle">Preparing for the Future of Work</h2>
+                <div class="speaker-notes">
+                    <p><i class="fa-solid fa-microphone"></i> <strong>Key Idea:</strong> AI will change how people work across many industries.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Question to Students -->
+        <section class="slide" id="slide-2">
+            <div class="content-wrapper text-center">
+                <h2 class="slide-title">What job do you want to have in the future?</h2>
+                <div class="interactive-grid choice-grid">
+                    <button class="choice-btn" data-reveal="AI will help doctors analyze medical data and suggest treatments.">
+                        <i class="fa-solid fa-stethoscope"></i> Doctor
+                    </button>
+                    <button class="choice-btn" data-reveal="Engineers will use AI to design stronger buildings and better machines.">
+                        <i class="fa-solid fa-hard-hat"></i> Engineer
+                    </button>
+                    <button class="choice-btn" data-reveal="Teachers will use AI to create personalized lesson plans for each student.">
+                        <i class="fa-solid fa-chalkboard-user"></i> Teacher
+                    </button>
+                    <button class="choice-btn" data-reveal="Designers will use AI to quickly generate variations of their artistic concepts.">
+                        <i class="fa-solid fa-pen-nib"></i> Designer
+                    </button>
+                    <button class="choice-btn" data-reveal="Entrepreneurs will use AI to analyze market trends and automate their business.">
+                        <i class="fa-solid fa-rocket"></i> Entrepreneur
+                    </button>
+                </div>
+                <!-- This will be revealed upon clicking a choice -->
+                <div class="reveal-box hidden" id="slide2-reveal">
+                    <h3><i class="fa-solid fa-wand-magic-sparkles"></i> AI will likely influence this career!</h3>
+                    <p class="reveal-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Technology Has Always Changed Jobs -->
+        <section class="slide" id="slide-3">
+            <div class="content-wrapper">
+                <h2 class="slide-title text-center">Technology Has Always Changed Jobs</h2>
+                
+                <div class="timeline-container">
+                    <div class="timeline-item fade-in-step" style="--delay: 1">
+                        <div class="timeline-icon"><i class="fa-solid fa-tractor"></i></div>
+                        <div class="timeline-content">
+                            <h3>Machines</h3>
+                            <p>Changed farming and manufacturing</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item fade-in-step" style="--delay: 2">
+                        <div class="timeline-icon"><i class="fa-solid fa-desktop"></i></div>
+                        <div class="timeline-content">
+                            <h3>Computers</h3>
+                            <p>Changed office work and calculations</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item fade-in-step" style="--delay: 3">
+                        <div class="timeline-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div class="timeline-content">
+                            <h3>Internet</h3>
+                            <p>Changed global communication</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item timeline-current fade-in-step highlight-pulse" style="--delay: 4">
+                        <div class="timeline-icon accent"><i class="fa-solid fa-robot"></i></div>
+                        <div class="timeline-content">
+                            <h3 class="gradient-text">Artificial Intelligence</h3>
+                            <p>The next major change in how we work</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="key-message text-center glass-panel fade-in-step" style="--delay: 5">
+                    <p><i class="fa-solid fa-lightbulb"></i> <strong>Remember:</strong> Change often creates exciting new opportunities.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: AI is Already Everywhere -->
+        <section class="slide" id="slide-4">
+            <div class="content-wrapper">
+                <h2 class="slide-title text-center">AI is Already Everywhere</h2>
+                
+                <div class="industry-grid">
+                    <div class="industry-card fade-in-up" style="--delay: 1">
+                        <i class="fa-solid fa-film card-icon"></i>
+                        <h3>Entertainment</h3>
+                        <p>Netflix movie recommendations</p>
+                    </div>
+                    <div class="industry-card fade-in-up" style="--delay: 2">
+                        <i class="fa-solid fa-map-location-dot card-icon"></i>
+                        <h3>Transportation</h3>
+                        <p>Google Maps navigation routes</p>
+                    </div>
+                    <div class="industry-card fade-in-up" style="--delay: 3">
+                        <i class="fa-solid fa-mobile-screen card-icon"></i>
+                        <h3>Daily Tech</h3>
+                        <p>Siri & Alexa voice assistants</p>
+                    </div>
+                    <div class="industry-card fade-in-up" style="--delay: 4">
+                        <i class="fa-solid fa-heart-pulse card-icon"></i>
+                        <h3>Healthcare</h3>
+                        <p>Smart watches tracking health</p>
+                    </div>
+                    <div class="industry-card fade-in-up" style="--delay: 5">
+                        <i class="fa-solid fa-money-bill-trend-up card-icon"></i>
+                        <h3>Finance</h3>
+                        <p>Fraud detection in banking</p>
+                    </div>
+                    <div class="industry-card fade-in-up" style="--delay: 6">
+                        <i class="fa-solid fa-graduation-cap card-icon"></i>
+                        <h3>Education</h3>
+                        <p>Language learning apps like Duolingo</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Careers That Use AI -->
+        <section class="slide" id="slide-5">
+            <div class="content-wrapper">
+                <h2 class="slide-title text-center">Professionals Already Using AI</h2>
+                
+                <div class="split-layout">
+                    <div class="left-col">
+                        <ul class="fancy-list">
+                            <li class="fade-in-right" style="--delay: 1">
+                                <div class="list-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                                <div>
+                                    <h4>Doctors</h4>
+                                    <p>Use AI to analyze medical scans faster.</p>
+                                </div>
+                            </li>
+                            <li class="fade-in-right" style="--delay: 2">
+                                <div class="list-icon"><i class="fa-solid fa-palette"></i></div>
+                                <div>
+                                    <h4>Designers</h4>
+                                    <p>Use AI tools to generate graphics and layouts.</p>
+                                </div>
+                            </li>
+                            <li class="fade-in-right" style="--delay: 3">
+                                <div class="list-icon"><i class="fa-solid fa-code"></i></div>
+                                <div>
+                                    <h4>Programmers</h4>
+                                    <p>Use AI coding assistants to write code efficiently.</p>
+                                </div>
+                            </li>
+                            <li class="fade-in-right" style="--delay: 4">
+                                <div class="list-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                                <div>
+                                    <h4>Teachers</h4>
+                                    <p>Use AI for personalized learning materials.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="right-col center-flex">
+                        <div class="big-message glass-panel floating">
+                            <h3 class="gradient-text text-center">AI helps people work smarter and faster!</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: New Careers Created by AI -->
+        <section class="slide" id="slide-6">
+            <div class="content-wrapper">
+                <h2 class="slide-title text-center">New Careers Created by AI</h2>
+                <p class="subtitle text-center mb-loose">Many of these careers did not exist 15–20 years ago!</p>
+                
+                <div class="career-cards-container">
+                    <div class="career-card" style="--delay: 1">
+                        <div class="card-header">
+                            <i class="fa-solid fa-microchip"></i>
+                            <h3>AI Engineer</h3>
+                        </div>
+                        <p>Builds and trains the AI models that power new applications.</p>
+                    </div>
+                    
+                    <div class="career-card" style="--delay: 2">
+                        <div class="card-header">
+                            <i class="fa-solid fa-chart-network"></i>
+                            <h3>Data Scientist</h3>
+                        </div>
+                        <p>Analyzes massive amounts of information to find patterns for AI.</p>
+                    </div>
+                    
+                    <div class="career-card" style="--delay: 3">
+                        <div class="card-header">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                            <h3>AI Ethics Specialist</h3>
+                        </div>
+                        <p>Ensures AI systems are fair, unbiased, and used responsibly.</p>
+                    </div>
+                    
+                    <div class="career-card" style="--delay: 4">
+                        <div class="card-header">
+                            <i class="fa-solid fa-robot"></i>
+                            <h3>Robotics Engineer</h3>
+                        </div>
+                        <p>Combines AI brains with physical machines to perform tasks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Jobs of the Future -->
+        <section class="slide" id="slide-7">
+            <div class="content-wrapper text-center">
+                <h2 class="slide-title">The Jobs of YOUR Future...</h2>
+                <h3 class="gradient-text mb-loose">...might not even exist yet!</h3>
+                
+                <div class="future-jobs-cluster">
+                    <div class="future-blob blob-1 floating" style="animation-delay: 0s;">
+                        <i class="fa-solid fa-brain"></i> AI Trainer
+                    </div>
+                    <div class="future-blob blob-2 floating" style="animation-delay: 1.2s;">
+                        <i class="fa-solid fa-vr-cardboard"></i> VR Designer
+                    </div>
+                    <div class="future-blob blob-3 floating" style="animation-delay: 0.5s;">
+                        <i class="fa-solid fa-rocket"></i> Space Tech Engineer
+                    </div>
+                    <div class="future-blob blob-4 floating" style="animation-delay: 1.8s;">
+                        <i class="fa-solid fa-leaf"></i> Climate Tech Specialist
+                    </div>
+                </div>
+                
+                <div class="key-message glass-panel center-margin mt-loose fade-in-up">
+                    <p><strong>Message:</strong> Students today will help invent these future careers!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Skills That Matter Most -->
+        <section class="slide" id="slide-8">
+            <div class="content-wrapper">
+                <h2 class="slide-title text-center">Future-Proof Skills</h2>
+                <p class="subtitle text-center mb-loose">Technology changes fast, but human skills remain fully valuable.</p>
+                
+                <div class="skills-hex-grid">
+                    <div class="hex-skill">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <span>Creativity</span>
+                    </div>
+                    <div class="hex-skill">
+                        <i class="fa-solid fa-puzzle-piece"></i>
+                        <span>Problem Solving</span>
+                    </div>
+                    <div class="hex-skill">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        <span>Critical Thinking</span>
+                    </div>
+                    <div class="hex-skill">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <span>Digital Literacy</span>
+                    </div>
+                    <div class="hex-skill">
+                        <i class="fa-solid fa-people-arrows"></i>
+                        <span>Communication</span>
+                    </div>
+                    <div class="hex-skill accent-hex">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                        <span>Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Humans + AI = Superpowers (Demo Panels Container) -->
+        <section class="slide" id="slide-9">
+            <div class="content-wrapper">
+                <h2 class="slide-title text-center">Humans <span class="gradient-text">+</span> AI</h2>
+                <p class="subtitle text-center mb-loose">The future is humans working <em>with</em> AI to achieve more.</p>
+                
+                <div class="demo-tabs text-center">
+                    <button class="demo-tab active" data-target="demo-medical">Medicine</button>
+                    <button class="demo-tab" data-target="demo-art">Art</button>
+                    <button class="demo-tab" data-target="demo-coding">Programming</button>
+                </div>
+
+                <div class="demo-panels-container">
+                    
+                    <!-- Demo 1: Medicine -->
+                    <div class="demo-panel active" id="demo-medical">
+                        <div class="demo-split">
+                            <div class="demo-info">
+                                <h3><i class="fa-solid fa-staff-snake"></i> AI in Medicine</h3>
+                                <p><strong>Scenario:</strong> AI analyzing medical scans (like X-Rays or MRIs).</p>
+                                <p>Doctors use AI as a second set of eyes to detect diseases earlier and with higher accuracy.</p>
+                                <button class="btn-primary animate-demo-btn">Run Analysis</button>
+                            </div>
+                            <div class="demo-visual">
+                                <div class="scan-container">
+                                    <div class="xray-placeholder">
+                                         <i class="fa-solid fa-lungs xray-icon"></i>
+                                    </div>
+                                    <div class="scan-line"></div>
+                                    <div class="diagnosis-result hidden">
+                                        <span class="badge success"><i class="fa-solid fa-check"></i> Analysis Complete</span>
+                                        <p>Anomaly detected in upper right quadrant. Confidence: 94%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Demo 2: Art -->
+                    <div class="demo-panel" id="demo-art">
+                        <div class="demo-split">
+                            <div class="demo-info">
+                                <h3><i class="fa-solid fa-palette"></i> AI in Art</h3>
+                                <p><strong>Tool example:</strong> Midjourney / DALL-E</p>
+                                <p>Artists combine their creative vision with AI tools to rapidly generate concepts and detailed artwork.</p>
+                                <div class="prompt-box">
+                                    <code>/imagine prompt: futuristic glowing city in space --v 5</code>
+                                    <button class="btn-primary animate-demo-btn mt-tight">Generate Art</button>
+                                </div>
+                            </div>
+                            <div class="demo-visual">
+                                <div class="art-container">
+                                    <div class="art-loader">
+                                        <i class="fa-solid fa-wand-magic-sparkles fa-spin"></i>
+                                        <span>Generating...</span>
+                                    </div>
+                                    <div class="art-result hidden">
+                                        <!-- Using a placeholder gradient pattern for "art" -->
+                                        <div class="generated-art-placeholder"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Demo 3: Coding -->
+                    <div class="demo-panel" id="demo-coding">
+                        <div class="demo-split">
+                            <div class="demo-info">
+                                <h3><i class="fa-solid fa-code"></i> AI Coding Assistant</h3>
+                                <p><strong>Tool example:</strong> GitHub Copilot</p>
+                                <p>Programmers use AI to write code faster. The AI suggests lines of code based on comments.</p>
+                                <button class="btn-primary animate-demo-btn">Request Suggestion</button>
+                            </div>
+                            <div class="demo-visual">
+                                <div class="code-editor">
+                                    <div class="editor-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                        <span class="editor-title">script.js</span>
+                                    </div>
+                                    <div class="editor-body">
+                                        <pre><code class="language-javascript"><span class="comment">// Function to fly rocket to mars</span>
+function flyRocket() {
+<span class="ai-suggestion hidden">    engine.ignite();
+    navigation.setDestination('Mars');
+    thrusters.setTo(100);
+    console.log("Liftoff!");
+}</span></code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: What Students Can Start Learning -->
+        <section class="slide" id="slide-10">
+            <div class="content-wrapper text-center">
+                <h2 class="slide-title">What You Can Start Learning Now</h2>
+                
+                <div class="learning-path-grid mt-loose">
+                    <div class="learning-step fade-in-up" style="--delay: 1">
+                        <div class="icon-circle"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h4>Coding</h4>
+                    </div>
+                    <div class="learning-step fade-in-up" style="--delay: 2">
+                        <div class="icon-circle"><i class="fa-solid fa-microchip"></i></div>
+                        <h4>Tech Basics</h4>
+                    </div>
+                    <div class="learning-step fade-in-up" style="--delay: 3">
+                        <div class="icon-circle"><i class="fa-solid fa-robot"></i></div>
+                        <h4>AI Tools</h4>
+                    </div>
+                    <div class="learning-step fade-in-up" style="--delay: 4">
+                        <div class="icon-circle"><i class="fa-solid fa-puzzle-piece"></i></div>
+                        <h4>Problem Solving</h4>
+                    </div>
+                </div>
+
+                <div class="giant-quote glass-panel center-margin mt-loose fade-in-up" style="--delay: 5">
+                    <h2>"Curiosity is the most powerful future skill."</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Interactive Career Question -->
+        <section class="slide" id="slide-11">
+            <div class="content-wrapper text-center">
+                <h2 class="slide-title">Interactive Challenge</h2>
+                <h3 class="mb-loose">If you could build your own AI, what would it do?</h3>
+                
+                <div class="interactive-grid idea-grid">
+                    <button class="idea-btn" data-reveal="An AI that explains hard math problems simply, adapting to how you learn best!">
+                        <i class="fa-solid fa-book-open"></i> Homework Helper
+                    </button>
+                    <button class="idea-btn" data-reveal="An AI that generates entire game worlds and engaging stories on the fly!">
+                        <i class="fa-solid fa-gamepad"></i> Game Designer
+                    </button>
+                    <button class="idea-btn" data-reveal="An AI that speaks 50 languages and helps you practice conversation 24/7!">
+                        <i class="fa-solid fa-chalkboard-user"></i> Personal Tutor
+                    </button>
+                    <button class="idea-btn" data-reveal="A physical robot with AI that helps elderly people handle household chores securely!">
+                        <i class="fa-solid fa-robot"></i> Robot Assistant
+                    </button>
+                </div>
+                
+                <div class="reveal-box glass-panel hidden mt-loose" id="slide11-reveal">
+                    <h3><i class="fa-solid fa-star"></i> That sounds amazing!</h3>
+                    <p class="reveal-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Closing Message -->
+        <section class="slide" id="slide-12">
+            <div class="content-wrapper text-center">
+                <div class="closing-container">
+                    <h2 class="gradient-text title-large floating">The future of AI will not only<br>be built by engineers.</h2>
+                    
+                    <p class="subtitle mt-loose mb-loose">It will be built by:</p>
+                    <div class="builder-roles pb-loose">
+                        <span class="role-badge">Thinkers</span>
+                        <span class="role-badge">Creators</span>
+                        <span class="role-badge">Problem Solvers</span>
+                    </div>
+
+                    <div class="glass-panel highlight-border final-message mt-loose">
+                        <h2>"The next generation of innovators<br>may already be in this room."</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation Controls -->
+        <div class="controls-overlay">
+            <button class="nav-btn prev-btn" id="prevBtn" title="Previous Slide (Left Arrow)">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <span class="slide-counter" id="slideCounter">1 / 12</span>
+
+            <button class="nav-btn next-btn" id="nextBtn" title="Next Slide (Right Arrow or Space)">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI as a Friend: Using Artificial Intelligence for Learning</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+    
+    <!-- Background Decorators -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <div class="presentation-container" id="presentation">
+        
+        <!-- Slide 1: Title -->
+        <section class="slide active" id="slide-1">
+            <div class="slide-content center-content text-center">
+                <div class="icon-hero slide-in-top">
+                    <i class="ri-robot-2-fill"></i>
+                </div>
+                <h1 class="title animate-pop title-gradient">AI as a Friend</h1>
+                <h2 class="subtitle fade-in-up delay-1">Using Artificial Intelligence to Learn Smarter</h2>
+                
+                <div class="visuals-row fade-in-up delay-2 mt-4">
+                    <div class="visual-badge"><i class="ri-brain-line"></i> AI Brain Network</div>
+                    <div class="visual-badge"><i class="ri-book-open-line"></i> Learning Partner</div>
+                    <div class="visual-badge"><i class="ri-lightbulb-flash-line"></i> Smart Thinking</div>
+                </div>
+
+                <div class="speaker-hint fade-in delay-3 mt-4">
+                    <p><i class="ri-voiceprint-line"></i> <strong>Speaker hint:</strong> AI can become a learning partner, not just a tool.</p>
+                </div>
+                
+                <button class="primary-btn mt-4 pulse-anim" onclick="nextSlide()">Start Learning <i class="ri-arrow-right-line"></i></button>
+            </div>
+        </section>
+
+        <!-- Slide 2: Warm-Up Question -->
+        <section class="slide" id="slide-2">
+            <div class="slide-content center-content text-center">
+                <h2 class="section-title slide-in-top">Warm-Up Question <i class="ri-question-answer-line icon-accent"></i></h2>
+                <h3 class="display-text mb-4">What is the hardest part of studying?</h3>
+                
+                <div class="interactive-grid cols-2 fade-in-up delay-1" id="warmup-choices">
+                    <div class="choice-card" onclick="handleWarmupChoice(this)">
+                        <i class="ri-file-text-line icon-large text-blue"></i>
+                        <h4>Understanding difficult topics</h4>
+                    </div>
+                    <div class="choice-card" onclick="handleWarmupChoice(this)">
+                        <i class="ri-pencil-ruler-2-line icon-large text-purple"></i>
+                        <h4>Writing assignments</h4>
+                    </div>
+                    <div class="choice-card" onclick="handleWarmupChoice(this)">
+                        <i class="ri-search-eye-line icon-large text-green"></i>
+                        <h4>Finding information</h4>
+                    </div>
+                    <div class="choice-card" onclick="handleWarmupChoice(this)">
+                        <i class="ri-lightbulb-line icon-large text-yellow"></i>
+                        <h4>Getting ideas for projects</h4>
+                    </div>
+                </div>
+
+                <div class="feedback-message hidden mt-4" id="warmup-feedback">
+                    <div class="alert-box success slide-in-bottom">
+                        <i class="ri-magic-line"></i> <strong>Great point!</strong> AI tools can help with many of these challenges. Let's see how.
+                    </div>
+                    <button class="primary-btn mt-2 fade-in" onclick="nextSlide()">Discover How <i class="ri-arrow-right-line"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: AI as Your Study Assistant -->
+        <section class="slide" id="slide-3">
+            <div class="slide-content split-layout">
+                <div class="content-left slide-in-left text-left">
+                    <div class="tag">Role 1</div>
+                    <h2 class="section-title">AI as Your <span class="text-gradient">Study Assistant</span></h2>
+                    
+                    <ul class="feature-list mt-3">
+                        <li><i class="ri-check-line icon-accent"></i> Understand difficult topics</li>
+                        <li><i class="ri-check-line icon-accent"></i> Summarize long texts</li>
+                        <li><i class="ri-check-line icon-accent"></i> Explain concepts simply</li>
+                        <li><i class="ri-check-line icon-accent"></i> Answer questions quickly</li>
+                    </ul>
+
+                    <div class="tool-mention mt-3">
+                        <p><strong>Example Tool:</strong></p>
+                        <div class="tool-badge"><i class="ri-openai-fill"></i> ChatGPT</div>
+                    </div>
+                </div>
+                
+                <div class="content-right slide-in-right">
+                    <div class="demo-panel glass-panel">
+                        <div class="panel-header">
+                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            <span class="panel-title">Demo 1: Study Help</span>
+                        </div>
+                        <div class="panel-body">
+                            <div class="user-prompt">
+                                <i class="ri-user-smile-line"></i>
+                                <div class="message-bubble user-message">
+                                    Explain photosynthesis like I'm 14 years old.
+                                </div>
+                            </div>
+                            
+                            <div class="demo-controls text-center mt-2">
+                                <button class="action-btn run-demo" id="run-demo-1" onclick="runDemo1()">
+                                    <i class="ri-play-fill"></i> Run Demo
+                                </button>
+                            </div>
+
+                            <div class="ai-response-container hidden mt-2" id="demo-1-output">
+                                <i class="ri-robot-2-line ai-icon"></i>
+                                <div class="message-bubble ai-message">
+                                    <span class="typing-target" id="typing-1"></span>
+                                    <span class="cursor"></span>
+                                </div>
+                            </div>
+
+                            <div class="demo-feedback hidden mt-2 text-center fade-in delay-2" id="demo-1-feedback">
+                                <p class="small-text font-italic text-muted mb-2">Did this explanation make the topic easier?</p>
+                                <div class="feedback-thumbs">
+                                    <button class="icon-btn" onclick="this.classList.add('selected')"><i class="ri-thumb-up-line"></i></button>
+                                    <button class="icon-btn" onclick="this.classList.add('selected')"><i class="ri-thumb-down-line"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="engagement-footer slide-in-bottom">
+                <p><strong>Question to class:</strong> What subject could AI help you learn right now?</p>
+            </div>
+        </section>
+
+        <!-- Slide 4: AI for Homework Help -->
+        <section class="slide" id="slide-4">
+            <div class="slide-content split-layout reverse">
+                <div class="content-left slide-in-right text-left">
+                    <div class="tag bg-yellow">Role 2</div>
+                    <h2 class="section-title">AI for <span class="text-gradient-alt">Homework Help</span></h2>
+                    
+                    <ul class="feature-list mt-3 glass-list">
+                        <li><i class="ri-focus-2-line icon-yellow"></i> Break down complex problems</li>
+                        <li><i class="ri-route-line icon-yellow"></i> Guide step-by-step thinking</li>
+                        <li><i class="ri-lightbulb-flash-line icon-yellow"></i> Give relatable examples</li>
+                    </ul>
+
+                    <div class="alert-box warning mt-3">
+                        <i class="ri-error-warning-line"></i>
+                        <strong>Important Rule:</strong><br>
+                        AI should support your thinking, not replace it. Use it to learn how to solve, not just to get the answer.
+                    </div>
+                </div>
+                
+                <div class="content-right slide-in-left">
+                     <div class="mockup-card">
+                        <div class="mockup-header">Math Buddy AI</div>
+                        <div class="mockup-chat">
+                            <div class="chat-row right">
+                                <div class="chat-bubble user">Help me solve: 3x + 15 = 30</div>
+                            </div>
+                            <div class="chat-row left delay-1 fade-in" id="slide4-ai-chat" style="opacity: 0;">
+                                <div class="chat-bubble ai">
+                                    Sure! Let's solve it together step by step.<br><br>
+                                    <strong>Step 1:</strong> Start by isolating terms with x. What do you think we should do with the '+ 15'?
+                                </div>
+                            </div>
+                        </div>
+                        <button class="action-btn sm mt-2" onclick="document.getElementById('slide4-ai-chat').style.opacity = 1">Show AI Response</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: AI for Writing Improvement -->
+        <section class="slide" id="slide-5">
+            <div class="slide-content split-layout">
+                <div class="content-left slide-in-left text-left">
+                    <div class="tag bg-green">Role 3</div>
+                    <h2 class="section-title">AI for <span class="text-gradient-green">Writing Improvement</span></h2>
+                    
+                    <div class="grid cols-2 mt-3 mb-3">
+                        <div class="info-card sm"><i class="ri-text"></i> Grammar Fixes</div>
+                        <div class="info-card sm"><i class="ri-bubble-chart-line"></i> Clearer Sentences</div>
+                        <div class="info-card sm"><i class="ri-translate-2"></i> Better Vocabulary</div>
+                        <div class="info-card sm"><i class="ri-layout-4-line"></i> Essay Structure</div>
+                    </div>
+                    
+                    <p class="highlight-text"><i class="ri-quill-pen-line"></i> Example prompt: "Improve this paragraph and make it clearer."</p>
+                </div>
+                
+                <div class="content-right slide-in-right">
+                    <div class="demo-panel glass-panel">
+                        <div class="panel-header">
+                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            <span class="panel-title">Demo 2: Writing Polish</span>
+                        </div>
+                        <div class="panel-body">
+                            <div class="editor-view">
+                                <div class="editor-tab active">Original Draft <i class="ri-file-edit-line"></i></div>
+                                <div class="editor-content draft-text">
+                                    "AI is good. It helps lots of people do things fast. Sometimes people use it for bad things but mostly it is good for studying. I like it."
+                                </div>
+                            </div>
+                            
+                            <div class="demo-controls text-center mt-2">
+                                <button class="action-btn generate" id="run-demo-2" onclick="runDemo2()">
+                                    <i class="ri-magic-line"></i> Polish Text
+                                </button>
+                            </div>
+
+                            <div class="editor-view hidden mt-2" id="demo-2-output">
+                                <div class="editor-tab improved">AI Improved <i class="ri-sparkling-fill"></i></div>
+                                <div class="editor-content improved-text ai-message">
+                                    <span class="typing-target" id="typing-2"></span>
+                                    <span class="cursor"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: AI for Brainstorming -->
+        <section class="slide" id="slide-6">
+            <div class="slide-content center-content text-center">
+                <div class="tag bg-purple slide-in-top">Role 4</div>
+                <h2 class="section-title slide-in-top">AI for <span class="text-gradient">Brainstorming Ideas</span></h2>
+                
+                <p class="subtitle fade-in mb-3">Staring at a blank page is hard. AI can help you generate ideas!</p>
+                
+                <div class="interactive-grid cols-3 mt-3 fade-in-up delay-1">
+                    <div class="idea-category">
+                        <i class="ri-article-line text-blue"></i>
+                        <span>Essays</span>
+                    </div>
+                    <div class="idea-category">
+                        <i class="ri-slideshow-3-line text-yellow"></i>
+                        <span>Presentations</span>
+                    </div>
+                    <div class="idea-category">
+                        <i class="ri-flask-line text-green"></i>
+                        <span>Science Projects</span>
+                    </div>
+                    <div class="idea-category">
+                        <i class="ri-pencil-line text-purple"></i>
+                        <span>Creative Stories</span>
+                    </div>
+                     <div class="idea-category">
+                        <i class="ri-gamepad-line text-red"></i>
+                        <span>Game Design</span>
+                    </div>
+                     <div class="idea-category">
+                        <i class="ri-music-2-line text-teal"></i>
+                        <span>Song Lyrics</span>
+                    </div>
+                </div>
+
+                <div class="demo-inline-container mt-4 fade-in-up delay-2">
+                    <div class="input-bar glass-input">
+                        <i class="ri-search-line"></i>
+                        <span>Give me 5 science project ideas about climate change</span>
+                        <button class="primary-btn sm" onclick="runIdeaGenerator(this)" id="btn-generate-idea">
+                            Generate <i class="ri-flashlight-fill"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="idea-results hidden mt-3" id="idea-results">
+                        <ul class="animated-list text-left">
+                            <li class="hidden-item">1. Ocean Acidification simulation using household acids.</li>
+                            <li class="hidden-item">2. Analyzing local temperature data trends past 50 years.</li>
+                            <li class="hidden-item">3. Building a mini solar greenhouse.</li>
+                            <li class="hidden-item">4. Testing different materials for urban heat island mitigation.</li>
+                            <li class="hidden-item">5. Calculating carbon footprints of different school lunches.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: AI for Learning New Skills -->
+        <section class="slide" id="slide-7">
+            <div class="slide-content split-layout">
+                 <div class="content-left slide-in-left">
+                    <div class="skill-graphic relative">
+                        <div class="center-circle pulse-anim"><i class="ri-graduation-cap-fill"></i> You</div>
+                        <div class="orbit-item pos-1"><i class="ri-code-box-line"></i> Coding</div>
+                        <div class="orbit-item pos-2"><i class="ri-translate"></i> Languages</div>
+                        <div class="orbit-item pos-3"><i class="ri-palette-line"></i> Art</div>
+                        <div class="orbit-item pos-4"><i class="ri-music-line"></i> Music</div>
+                        <div class="orbit-item pos-5"><i class="ri-puzzle-line"></i> Logic</div>
+                    </div>
+                </div>
+                
+                <div class="content-right slide-in-right text-left">
+                    <div class="tag">Next Step</div>
+                    <h2 class="section-title">AI for <span class="text-gradient">Learning New Skills</span></h2>
+                    
+                    <p class="description mt-3">AI is the ultimate personalized tutor. It can adapt to your pace and learning style for almost any skill.</p>
+
+                    <div class="prompt-card mt-3">
+                        <div class="prompt-header"><i class="ri-terminal-box-line"></i> Student Prompt</div>
+                        <div class="prompt-body">
+                            "I want to learn beginner Python programming. Can you create a 7-day learning plan for me assuming I have zero experience?"
+                        </div>
+                    </div>
+                    
+                    <div class="engagement-footer mt-3" style="position: static; text-align: left; padding: 1rem;">
+                        <p><strong><i class="ri-chat-1-line icon-accent"></i> Ask yourselves:</strong> If AI could teach you ONE new skill instantly, what would it be?</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Creative AI -->
+        <section class="slide" id="slide-8">
+            <div class="slide-content center-content text-center">
+                <div class="tag bg-teal slide-in-top">Generative AI</div>
+                <h2 class="section-title slide-in-top">Bringing Ideas to Life with <span class="text-gradient-teal">Creative AI</span></h2>
+                
+                <div class="tool-mention mb-3 fade-in">
+                    <p><strong>Tools like:</strong></p>
+                    <div class="tool-badge"><i class="ri-brush-line"></i> DALL-E, Midjourney, Adobe Firefly</div>
+                </div>
+
+                <div class="demo-panel glass-panel mt-3 max-w-800 mx-auto fade-in-up delay-1">
+                    <div class="panel-header">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="panel-title">Demo 3: Image Generation</span>
+                    </div>
+                    <div class="panel-body text-center">
+                        <p class="prompt-text mb-2"><strong>Prompt:</strong> "A realistic robot teacher teaching high school students inside a futuristic classroom orbiting in space, cinematic lighting."</p>
+                        
+                        <button class="primary-btn pulse-anim mb-3" id="run-demo-3" onclick="runDemo3()">
+                            <i class="ri-image-edit-line"></i> Generate Image
+                        </button>
+                        
+                        <div class="image-generation-area" id="demo-3-output">
+                            <div class="placeholder-box" id="image-placeholder">
+                                <i class="ri-image-add-line icon-huge text-muted"></i>
+                                <p class="text-muted mt-2">Image will appear here</p>
+                            </div>
+                            <div class="loading-state hidden" id="image-loading">
+                                <div class="spinner"></div>
+                                <p class="mt-2 type-loading">Synthesizing pixels...</p>
+                                <div class="progress-bar-mini mt-1"><div class="fill" id="img-progress"></div></div>
+                            </div>
+                            <div class="result-image hidden reveal-zoom" id="image-result">
+                                <div class="simulated-art">
+                                    <div class="art-bg"></div>
+                                    <div class="art-robot"><i class="ri-robot-2-fill"></i></div>
+                                    <div class="art-stars"></div>
+                                    <div class="art-overlay">Generated by AI Simulator</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Responsible AI Use -->
+        <section class="slide" id="slide-9">
+             <div class="slide-content split-layout">
+                <div class="content-left slide-in-left text-left">
+                    <div class="tag bg-yellow">Crucial Mindset</div>
+                    <h2 class="section-title">Using AI <span class="text-gradient-alt">Responsibly</span></h2>
+                    
+                    <div class="key-message-box mt-3 mb-3 hover-lift">
+                        <i class="ri-shield-keyhole-line icon-large text-yellow"></i>
+                        <p class="mt-2"><strong>Key Message:</strong></p>
+                        <p>AI should support your learning journey, not replace the hard work of learning itself.</p>
+                    </div>
+                </div>
+                
+                <div class="content-right slide-in-right">
+                    <ul class="rule-list">
+                        <li class="rule-card">
+                            <div class="rule-icon"><i class="ri-search-eye-line text-blue"></i></div>
+                            <div class="rule-text">
+                                <h4>Verify everything</h4>
+                                <p>AI can make mistakes or "hallucinate" facts. Always double-check.</p>
+                            </div>
+                        </li>
+                        <li class="rule-card delay-1 fade-in-up">
+                            <div class="rule-icon"><i class="ri-brain-line text-purple"></i></div>
+                            <div class="rule-text">
+                                <h4>Understand the answers</h4>
+                                <p>Don't just copy. Ask the AI to explain until you truly get it.</p>
+                            </div>
+                        </li>
+                        <li class="rule-card delay-2 fade-in-up">
+                            <div class="rule-icon"><i class="ri-edit-circle-line text-green"></i></div>
+                            <div class="rule-text">
+                                <h4>Write your own ideas</h4>
+                                <p>Use AI for inspiration and outline structuring, but use your own voice.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: When NOT to Use AI -->
+        <section class="slide" id="slide-10">
+            <div class="slide-content center-content text-center">
+                <div class="icon-hero error slide-in-top">
+                    <i class="ri-spam-3-fill"></i>
+                </div>
+                <h2 class="title slide-in-top mt-2">When <span class="text-danger">NOT</span> to Use AI</h2>
+                
+                <div class="interactive-grid cols-3 mt-4 fade-in-up delay-1">
+                    <div class="danger-card">
+                        <i class="ri-a-b-line text-danger icon-large"></i>
+                        <h4>Cheating on Exams</h4>
+                        <p>Bypassing the test defeats the purpose of evaluating your skills.</p>
+                    </div>
+                    <div class="danger-card">
+                        <i class="ri-clipboard-line text-danger icon-large"></i>
+                        <h4>Submitting Blindly</h4>
+                        <p>Handing in AI essays without reading or understanding them.</p>
+                    </div>
+                    <div class="danger-card">
+                        <i class="ri-bug-line text-danger icon-large"></i>
+                        <h4>Spreading Misinformation</h4>
+                        <p>Using AI to generate fake news, fake images, or harmful content.</p>
+                    </div>
+                </div>
+
+                <div class="quote-box mt-4 fade-in delay-2">
+                    <p>"Responsible use of technology is what makes you a better learner and a smarter thinker."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Interactive Prompt Activity -->
+        <section class="slide" id="slide-11">
+            <div class="slide-content center-content text-center">
+                <div class="tag bg-blue slide-in-top">Live Activity</div>
+                <h2 class="section-title slide-in-top">Try it Yourself! <i class="ri-flashlight-line icon-yellow"></i></h2>
+                <p class="subtitle mb-3 fade-in">Let's see the AI in action. Pick a prompt to send to our simulated AI.</p>
+
+                <div class="prompt-activity-container shadow-lg fade-in-up delay-1">
+                    <div class="prompt-buttons">
+                        <button class="activity-btn" onclick="runActivityDemo('blackhole', this)">
+                            <i class="ri-planet-line"></i> Explain black holes simply
+                        </button>
+                        <button class="activity-btn" onclick="runActivityDemo('story', this)">
+                            <i class="ri-quill-pen-line"></i> Write a short robot story
+                        </button>
+                        <button class="activity-btn" onclick="runActivityDemo('memory', this)">
+                            <i class="ri-mind-map"></i> Teach me a quick memory trick
+                        </button>
+                    </div>
+
+                    <div class="activity-output bg-dark mt-3 hidden" id="activity-output">
+                        <div class="output-header">
+                            <i class="ri-robot-2-line"></i> AI Simulator Hub
+                        </div>
+                        <div class="output-body">
+                            <span class="typing-target" id="activity-typing"></span>
+                            <span class="cursor" id="activity-cursor"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Transition -->
+        <section class="slide" id="slide-12">
+            <div class="slide-content split-layout center-content text-center">
+                 <div class="transition-hero fade-in-up">
+                    <div class="orbit-container">
+                        <div class="center-planet"><i class="ri-robot-fill"></i></div>
+                        <!-- Simple visual elements via CSS -->
+                        <div class="satellite sat-1"><i class="ri-briefcase-4-fill"></i></div>
+                        <div class="satellite sat-2"><i class="ri-building-4-fill"></i></div>
+                        <div class="satellite sat-3"><i class="ri-rocket-2-fill"></i></div>
+                    </div>
+                </div>
+
+                <div class="transition-text mt-4 slide-in-bottom delay-1">
+                    <div class="tag mb-2">Up Next</div>
+                    <h2 class="title text-gradient">AI & Future Careers</h2>
+                    <p class="display-text mt-2">AI will not only change how we learn...</p>
+                    <p class="display-text text-bold">It will also revolutionize future jobs.</p>
+                    
+                    <button class="primary-btn mt-4 shadow-lg pulse-anim" onclick="alert('Proceed to next chapter/presentation')">
+                        Continue to Part 2 <i class="ri-arrow-right-double-line"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation Controls -->
+        <nav class="presentation-nav">
+            <button class="nav-btn prev-btn" id="prevBtn" onclick="prevSlide()" disabled>
+                <i class="ri-arrow-left-s-line"></i>
+            </button>
+            <div class="slide-indicator">
+                <span id="currentSlideNum">1</span> / <span id="totalSlidesNum">12</span>
+            </div>
+            <button class="nav-btn next-btn" id="nextBtn" onclick="nextSlide()">
+                <i class="ri-arrow-right-s-line"></i>
+            </button>
+        </nav>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar-container">
+            <div class="progress-fill" id="progressBar"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

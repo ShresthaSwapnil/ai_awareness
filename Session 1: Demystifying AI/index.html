@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demystifying AI</title>
+    <!-- Use Google Fonts Outfit for a modern, energetic, youthful feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons via CDN for lightweight SVG icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Progress Bar at top -->
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Slides Wrapper (Horizontal Translation) -->
+        <div class="slides-wrapper" id="slidesWrapper">
+            
+            <!-- Slide 1: Title -->
+            <section class="slide active" id="slide1">
+                <div class="content-wrapper text-center grow-vertical animate-slide-up">
+                    <img src="assets/ai_brain_network.png" alt="AI Brain Logo" class="hero-image mx-auto mb-4 floating-anim drop-shadow-glow">
+                    <h1 class="display-title font-bold text-gradient neon-glow mb-2">Demystifying AI</h1>
+                    <p class="subtitle text-secondary font-medium">Understanding the Technology Shaping Your Future</p>
+                </div>
+            </section>
+
+            <!-- Slide 2: Icebreaker -->
+            <section class="slide" id="slide2">
+                <div class="content-wrapper text-center grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-4"><i data-lucide="sparkles" class="icon-inline text-accent"></i> Let's Break the Ice</h2>
+                    <p class="subtitle text-secondary mb-6">Who here has used AI today? Click to guess.</p>
+                    
+                    <div class="grid grid-cols-3 gap-4 mx-auto max-w-lg mb-6">
+                        <button class="interactive-btn glass-card icebreaker-btn" data-answer="voice">
+                            <i data-lucide="mic" class="lg-icon mb-2"></i><br>Voice Assistant
+                        </button>
+                        <button class="interactive-btn glass-card icebreaker-btn" data-answer="video">
+                            <i data-lucide="youtube" class="lg-icon mb-2"></i><br>Video Recs
+                        </button>
+                        <button class="interactive-btn glass-card icebreaker-btn" data-answer="filters">
+                            <i data-lucide="camera" class="lg-icon mb-2"></i><br>Photo Filters
+                        </button>
+                    </div>
+
+                    <div id="icebreakerResult" class="hidden result-box glass-panel p-4 text-accent font-bold animate-fade-in">
+                        You probably interact with AI many times every day! 🎉
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 3: What is AI? -->
+            <section class="slide" id="slide3">
+                <div class="content-wrapper grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-6 text-center">What is Artificial Intelligence?</h2>
+                    
+                    <div class="split-layout">
+                        <div class="text-block glass-panel p-6">
+                            <p class="text-large text-secondary mb-4">AI means computers that can:</p>
+                            <ul class="feature-list">
+                                <li><i data-lucide="brain"></i> Learn from data</li>
+                                <li><i data-lucide="scan"></i> Recognize patterns</li>
+                                <li><i data-lucide="lightbulb"></i> Make decisions</li>
+                                <li><i data-lucide="puzzle"></i> Solve problems</li>
+                            </ul>
+                            <div class="key-takeaway mt-6 p-4 border-l-4">
+                                <strong>Key Idea:</strong> AI learns from examples just like people learn from experience.
+                            </div>
+                        </div>
+                        <div class="image-block flex-center">
+                            <img src="assets/brain_vs_computer.png" alt="Brain vs Computer" class="diagram-image rounded drop-shadow-glow">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 4: AI Around Us -->
+            <section class="slide" id="slide4">
+                <div class="content-wrapper grow-vertical text-center animate-slide-up">
+                    <h2 class="title font-bold mb-8">AI is All Around Us</h2>
+                    
+                    <div class="grid grid-cols-3 gap-6 max-w-3xl mx-auto">
+                        <div class="glass-card hover-glow p-6">
+                            <div class="icon-wrapper bg-red mb-4"><i data-lucide="play-square"></i></div>
+                            <h3 class="font-bold">YouTube</h3>
+                            <p class="text-sm text-secondary mt-2">Video Recommendations</p>
+                        </div>
+                        <div class="glass-card hover-glow p-6">
+                            <div class="icon-wrapper bg-blue mb-4"><i data-lucide="search"></i></div>
+                            <h3 class="font-bold">Google</h3>
+                            <p class="text-sm text-secondary mt-2">Search Suggestions</p>
+                        </div>
+                        <div class="glass-card hover-glow p-6">
+                            <div class="icon-wrapper bg-purple mb-4"><i data-lucide="instagram"></i></div>
+                            <h3 class="font-bold">Instagram</h3>
+                            <p class="text-sm text-secondary mt-2">Face Filters & Feed</p>
+                        </div>
+                        <div class="glass-card hover-glow p-6">
+                            <div class="icon-wrapper bg-green mb-4"><i data-lucide="smartphone"></i></div>
+                            <h3 class="font-bold">Face Unlock</h3>
+                            <p class="text-sm text-secondary mt-2">Biometric Security</p>
+                        </div>
+                        <div class="glass-card hover-glow p-6">
+                            <div class="icon-wrapper bg-teal mb-4"><i data-lucide="map"></i></div>
+                            <h3 class="font-bold">Navigation Apps</h3>
+                            <p class="text-sm text-secondary mt-2">Traffic Predictions</p>
+                        </div>
+                        <div class="glass-card flex-center border-dashed">
+                            <p class="font-bold text-gradient">And much more...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 5: How AI Learns -->
+            <section class="slide" id="slide5">
+                <div class="content-wrapper grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-2 text-center">How AI Learns</h2>
+                    <p class="text-center text-secondary mb-8">AI learns by analyzing enormous amounts of data.</p>
+                    
+                    <div class="split-layout">
+                        <div class="image-block flex-center">
+                            <img src="assets/ai_learning_dogs_cats.png" alt="AI learning from images" class="diagram-image rounded drop-shadow-glow floating-anim">
+                        </div>
+                        <div class="text-block glass-panel p-6">
+                            <h3 class="font-bold mb-4 text-accent">Example: Pattern Recognition</h3>
+                            <p class="mb-4 text-secondary">If we show an AI:</p>
+                            <div class="data-badge mb-2"><i data-lucide="image"></i> 10,000 Cat Photos</div>
+                            <div class="data-badge mb-4"><i data-lucide="image"></i> 10,000 Dog Photos</div>
+                            <p class="text-secondary">The AI analyzes edges, colors, and shapes to learn the <strong>patterns</strong> that make a cat different from a dog.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Human vs AI Activity -->
+            <section class="slide" id="slide6">
+                <div class="content-wrapper text-center grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-4">Interactive Activity: Human or AI?</h2>
+                    <p class="subtitle text-secondary mb-8">One of these images was created entirely by AI. Click your guess!</p>
+                    
+                    <div class="grid grid-cols-3 gap-6 max-w-3xl mx-auto mb-8">
+                        <div class="image-guess-card glass-card hover-glow cursor-pointer" id="guessA">
+                            <img src="assets/img_A.png" alt="City" class="guess-img rounded-t">
+                            <div class="p-4 font-bold text-lg">Image A</div>
+                        </div>
+                        <div class="image-guess-card glass-card hover-glow cursor-pointer" id="guessB">
+                            <img src="assets/img_B.png" alt="Dog" class="guess-img rounded-t">
+                            <div class="p-4 font-bold text-lg">Image B</div>
+                        </div>
+                        <div class="image-guess-card glass-card hover-glow cursor-pointer" id="guessC" data-is-ai="true">
+                            <img src="assets/img_C.png" alt="Robot" class="guess-img rounded-t">
+                            <div class="p-4 font-bold text-lg">Image C</div>
+                        </div>
+                    </div>
+                    
+                    <div id="guessResult" class="hidden result-box p-4 font-bold max-w-xl mx-auto text-xl animate-fade-in">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: Cool Things AI Can Do -->
+            <section class="slide" id="slide7">
+                <div class="content-wrapper grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-8 text-center">Cool Things AI Can Do</h2>
+                    
+                    <div class="split-layout">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="glass-card p-4 flex-center flex-col text-center">
+                                <i data-lucide="image" class="text-accent lg-icon mb-2"></i>
+                                <strong>Generate Images</strong>
+                                <span class="text-xs text-secondary">(DALL-E, Midjourney)</span>
+                            </div>
+                            <div class="glass-card p-4 flex-center flex-col text-center">
+                                <i data-lucide="pen-tool" class="text-accent lg-icon mb-2"></i>
+                                <strong>Write Stories</strong>
+                                <span class="text-xs text-secondary">(ChatGPT, Gemini)</span>
+                            </div>
+                            <div class="glass-card p-4 flex-center flex-col text-center">
+                                <i data-lucide="languages" class="text-accent lg-icon mb-2"></i>
+                                <strong>Translate Languages</strong>
+                            </div>
+                            <div class="glass-card p-4 flex-center flex-col text-center">
+                                <i data-lucide="music" class="text-accent lg-icon mb-2"></i>
+                                <strong>Recommend Music</strong>
+                            </div>
+                            <div class="glass-card p-4 flex-center flex-col text-center grid-col-span-2" style="grid-column: span 2;">
+                                <i data-lucide="heart-pulse" class="text-accent lg-icon mb-2"></i>
+                                <strong>Help Doctors Detect Diseases</strong>
+                            </div>
+                        </div>
+                        <div class="demo-trigger-block glass-panel p-8 text-center rounded flex flex-col gap-4">
+                            <h3 class="font-bold mb-2 text-gradient text-large">Want to see it in action?</h3>
+                            <button id="btnDemoChatbot" class="primary-btn glow-btn w-full">
+                                <i data-lucide="message-square" class="icon-inline"></i> Chatbot Demo
+                            </button>
+                            <button id="btnDemoImage" class="primary-btn glow-btn w-full bg-panel border border-accent">
+                                <i data-lucide="image" class="icon-inline"></i> Image Gen Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 8: AI Is Not Perfect -->
+            <section class="slide" id="slide8">
+                <div class="content-wrapper text-center grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-4 text-warning">Wait, AI Is Not Perfect</h2>
+                    <p class="subtitle text-secondary mb-8">AI is powerful, but it has limitations.</p>
+                    
+                    <div class="grid grid-cols-3 gap-6 max-w-3xl mx-auto mb-8">
+                        <div class="glass-card p-6 border-warning">
+                            <i data-lucide="alert-triangle" class="lg-icon text-warning mb-4 mx-auto"></i>
+                            <h3 class="font-bold mb-2">Hallucinations</h3>
+                            <p class="text-sm text-secondary">AI can confidently give incorrect answers or make things up.</p>
+                        </div>
+                        <div class="glass-card p-6 border-warning">
+                            <i data-lucide="help-circle" class="lg-icon text-warning mb-4 mx-auto"></i>
+                            <h3 class="font-bold mb-2">Misunderstanding</h3>
+                            <p class="text-sm text-secondary">AI doesn't truly "understand" context like humans do.</p>
+                        </div>
+                        <div class="glass-card p-6 border-warning">
+                            <i data-lucide="scissors" class="lg-icon text-warning mb-4 mx-auto"></i>
+                            <h3 class="font-bold mb-2">Bias & Flaws</h3>
+                            <p class="text-sm text-secondary">AI can learn bad habits or biases from the data it was trained on.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="key-takeaway p-4 border-l-4 inline-block mx-auto max-w-2xl bg-warning-light border-warning-dark text-warning-content font-medium rounded">
+                        <i data-lucide="user-check" class="icon-inline mr-2"></i> <strong>Key Message:</strong> AI is a powerful tool, but human thinking is still incredibly important.
+                    </div>
+                </div>
+            </section>
+            <!-- Slide 9: Real vs Fake Content -->
+            <section class="slide" id="slide9">
+                <div class="content-wrapper text-center grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-4">Real vs Fake Content</h2>
+                    <p class="subtitle text-secondary mb-8">AI can create deepfakes—fake voices, images, and videos. Drag the slider to compare.</p>
+                    
+                    <div class="comparison-slider mb-8 drop-shadow-glow">
+                        <div class="slider-img img-real text-secondary">
+                            <div>Real Video</div>
+                        </div>
+                        <div class="slider-img img-fake text-primary" id="fakeImgBlock">
+                            <div class="fake-content">AI Deepfake</div>
+                        </div>
+                        <input type="range" min="0" max="100" value="50" class="slider-handle" id="deepfakeSlider">
+                    </div>
+                    
+                    <div class="key-takeaway p-4 border-l-4 inline-block mx-auto max-w-2xl bg-warning-light border-warning-dark text-warning-content font-medium rounded">
+                        <i data-lucide="shield-alert" class="icon-inline mr-2"></i> Always think critically and verify information if something seems unbelievable online.
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 10: Why Learning AI Matters -->
+            <section class="slide" id="slide10">
+                <div class="content-wrapper grow-vertical animate-slide-up">
+                    <h2 class="title font-bold mb-8 text-center bg-clip-text text-gradient">Why You Should Learn About AI</h2>
+                    
+                    <div class="grid grid-cols-3 gap-6 max-w-4xl mx-auto mb-8">
+                        <div class="glass-card hover-glow p-8 text-center">
+                            <i data-lucide="briefcase" class="lg-icon text-accent mb-4 mx-auto"></i>
+                            <h3 class="font-bold mb-2 text-large">Future Careers</h3>
+                            <p class="text-secondary">AI will touch almost every job, from medicine to art to engineering.</p>
+                        </div>
+                        <div class="glass-card hover-glow p-8 text-center">
+                            <i data-lucide="cpu" class="lg-icon text-accent mb-4 mx-auto"></i>
+                            <h3 class="font-bold mb-2 text-large">Modern Tech</h3>
+                            <p class="text-secondary">Understanding how the apps you use every day actually work behind the scenes.</p>
+                        </div>
+                        <div class="glass-card hover-glow p-8 text-center">
+                            <i data-lucide="scale" class="lg-icon text-accent mb-4 mx-auto"></i>
+                            <h3 class="font-bold mb-2 text-large">Responsibility</h3>
+                            <p class="text-secondary">Knowing the risks helps us use AI safely, fairly, and ethically.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <p class="text-2xl font-bold italic text-gradient">"People who understand AI will shape the future."</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 11: Quick Quiz -->
+            <section class="slide" id="slide11">
+                <div class="content-wrapper text-center grow-vertical animate-slide-up max-w-3xl">
+                    <h2 class="title font-bold mb-4">Quick Recap Quiz</h2>
+                    <p class="subtitle text-secondary mb-8">Let's see what you remember!</p>
+                    
+                    <div id="quizContainer" class="glass-card p-10 text-left max-w-2xl mx-auto border-accent rounded-2xl">
+                        <div class="quiz-header">
+                            <span class="text-sm font-bold text-accent tracking-widest uppercase">Question <span id="quizCurrentNum">1</span></span>
+                            <div class="quiz-progress-dots" id="quizDots">
+                                <!-- Dots injected via JS -->
+                            </div>
+                        </div>
+                        <h3 id="quizQuestion" class="text-2xl font-bold mb-8 leading-tight">Can AI think exactly like humans?</h3>
+                        <div id="quizOptions" class="grid grid-cols-1 gap-4 mb-8">
+                            <!-- Options injected via JS -->
+                        </div>
+                        <div id="quizFeedback" class="hidden quiz-feedback-box font-medium"></div>
+                        <div class="text-right mt-6">
+                            <button id="quizNextBtn" class="primary-btn glow-btn hidden">Next Question <i data-lucide="arrow-right" class="icon-inline"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Slide 12: Transition Slide -->
+            <section class="slide" id="slide12">
+                <div class="content-wrapper text-center grow-vertical animate-slide-up">
+                    <h2 class="display-title font-bold mb-6 text-gradient neon-glow">AI as a Friend</h2>
+                    <p class="subtitle text-secondary mb-12">Using AI to Learn Smarter and Be More Creative</p>
+                    
+                    <div class="glass-card p-10 max-w-2xl mx-auto border-accent">
+                        <i data-lucide="rocket" class="lg-icon text-accent mb-6 mx-auto" style="width: 48px; height: 48px;"></i>
+                        <p class="text-xl font-bold mb-4">In the next session...</p>
+                        <p class="text-secondary">We'll explore how AI can help you with homework, studying, and turning your creative ideas into reality.</p>
+                    </div>
+                </div>
+            </section>
+            
+        </div>
+
+        <!-- Float Nav Controls -->
+        <div class="nav-controls glass-panel">
+            <button class="nav-btn" id="prevBtn" title="Previous Slide">
+                <i data-lucide="chevron-left"></i>
+            </button>
+            <div class="slide-counter">
+                <span id="currentSlideNum">1</span><span class="text-secondary opacity-50 mx-1">/</span><span id="totalSlideNum" class="text-secondary">1</span>
+            </div>
+            <button class="nav-btn" id="nextBtn" title="Next Slide">
+                <i data-lucide="chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- REUSABLE AI DEMO PANEL COMPONENTS -->
+        <div id="demoModal" class="hidden">
+            <div class="demo-backdrop"></div>
+            <div class="demo-panel glass-panel">
+                <div class="demo-header">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="bot" class="text-accent"></i>
+                        <h3 class="font-bold" id="demoTitle">AI Assistant</h3>
+                    </div>
+                    <button class="close-demo nav-btn" id="closeDemoBtn"><i data-lucide="x"></i></button>
+                </div>
+                
+                <div class="demo-body" id="demoBody">
+                    <div class="prompt-box mb-6">
+                        <div class="text-sm text-secondary mb-2 font-bold">User Prompt:</div>
+                        <div class="bg-darker p-4 rounded border-dashed" id="demoPromptText">...</div>
+                    </div>
+                    
+                    <div class="output-box">
+                        <div class="text-sm text-accent mb-2 font-bold flex items-center gap-2">
+                            <i data-lucide="cpu" style="width: 16px;"></i> AI Response:
+                        </div>
+                        <div class="bg-panel p-4 rounded min-h-[100px]" id="demoOutputWrap">
+                            <div id="demoTypingIndicator" class="hidden">
+                                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                            </div>
+                            <!-- Output injected here -->
+                            <div id="demoOutputContent" class="text-md"></div>
+                        </div>
+                    </div>
+                    
+                    <div id="demoFollowUp" class="hidden mt-6 text-center text-warning font-bold p-4 bg-warning-light rounded border-warning">
+                        <!-- Follow up questions or warnings -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Core Presentation Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
